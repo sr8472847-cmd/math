@@ -3,24 +3,68 @@
 
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1" name="viewport">
-</p><style>         
-          table {
-              border: 1px solid #ccc; 
-              border-collapse: collapse; 
-              width: 100%; 
-              margin: 20px 0; 
-              background-color: #f9f9f9;
-          }
-          th, tr {
-            border-bottom: 1px solid #ccc; 
-            background-color: #fff;
-          }
-          th, td {
-              border: 1px solid #ccc; 
-              color: #333; 
-              padding: 12px;
-          }       
-        </style>
+</p>
+
+<style>
+  /* ================================
+   PROFESSIONAL MATH BOX FIX
+   ================================ */
+
+/* Make MathML behave like a proper block */
+.katex,
+math[display="block"] {
+  display: block;
+  width: 100%;
+}
+
+/* Outer math container */
+.katex {
+  background: #f9fafb;
+  border-left: 4px solid #2563eb;
+  padding: 18px 24px;
+  margin: 20px 0;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+/* Remove forced centering */
+.katex-display,
+math {
+  text-align: left !important;
+}
+
+/* Fix squeezed text like "The", "cat" */
+.katex mtext,
+math mtext {
+  white-space: nowrap;
+  padding: 0 6px;
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 1em;
+}
+
+/* Improve line separation inside math */
+math mrow {
+  line-height: 1.6;
+}
+
+/* Prevent math from inheriting paragraph justify */
+p .katex,
+p math {
+  text-align: left !important;
+}
+
+/* Clean spacing between multiple math blocks */
+.katex + .katex {
+  margin-top: 14px;
+}
+
+/* Keep math size stable */
+.katex * {
+  box-sizing: border-box;
+}
+
+</style>
+
 
 
 <h1>📘 MATHEMATICAL FLOW WITH EQUATIONS &amp; EXAMPLE</h1>
